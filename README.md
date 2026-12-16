@@ -41,7 +41,7 @@ Trang gồm sáu chương. Nếu muốn xem dự án trước, bạn có thể v
 | 01 · Giới thiệu | Đọc lý do mình chọn công nghệ và cách mình học qua dự án |
 | 02 · Sản phẩm | Xem 9 dự án, mở phần chi tiết và truy cập bản demo hoặc mã nguồn khi có liên kết |
 | 03 · Hành trang | Khám phá 28 công cụ thuộc 5 nhóm kỹ năng. Rê chuột để dừng dải công cụ |
-| 04 · Cộng sự AI | Đọc cách mình làm việc cùng AI: các công cụ AI thường dùng (Claude Code, ChatGPT, Codex, Gemini), quy trình 4 bước, việc giao cho AI và việc mình tự giữ lại |
+| 04 · Cộng sự AI | Đọc cách mình làm việc cùng AI: các công cụ AI thường dùng (Claude, Claude Code, ChatGPT, Codex, Gemini, Antigravity), quy trình 4 bước, việc giao cho AI và việc mình tự giữ lại |
 | 05 · Chặng đường | Mở từng mốc về đại học, công việc bán thời gian, các dự án cá nhân và dự định tiếp theo |
 | 06 · Liên hệ | Sao chép email hoặc mở các kênh liên hệ như LinkedIn, GitHub và Zalo |
 | Ngôn ngữ | Chuyển giữa tiếng Việt và tiếng Anh ngay trên trang |
@@ -109,6 +109,7 @@ Trên Vercel, chọn thư mục gốc làm nguồn triển khai. [vercel.json](v
 
 - Trang không cần khóa API hoặc cơ sở dữ liệu. Toàn bộ nội dung trong HTML đều có thể đọc công khai.
 - Khi dùng lại mã nguồn, thay ảnh, thông tin cá nhân và đường dẫn liên hệ của tác giả trước khi triển khai.
+- Logo các công cụ AI ở Chương 04 lấy từ [LobeHub Icons](https://github.com/lobehub/lobe-icons) (giấy phép MIT). Các logo là thương hiệu của chủ sở hữu tương ứng, chỉ dùng để nhận diện công cụ.
 - Giao diện hỗ trợ `prefers-reduced-motion`. Trình duyệt cần kết nối Internet để tải phông từ Google Fonts.
 
 ## Giới hạn hiện tại
