@@ -18,7 +18,7 @@
 
 Mình là **Nguyễn Quang Vinh**, sinh viên Công nghệ thông tin tại Trường Đại học Kinh doanh và Công nghệ Hà Nội (HUBT). Mình xây dựng portfolio này để giới thiệu những dự án đã làm khi tìm cơ hội thực tập Web Developer.
 
-Trang gồm năm chương. Nếu muốn xem dự án trước, bạn có thể vào thẳng [bộ sưu tập sản phẩm](https://vinh-portfolio-flax.vercel.app/#projects). Mỗi dự án có phần mô tả vấn đề, cách mình xử lý, công nghệ đã dùng và những giới hạn còn lại.
+Trang gồm sáu chương. Nếu muốn xem dự án trước, bạn có thể vào thẳng [bộ sưu tập sản phẩm](https://vinh-portfolio-flax.vercel.app/#projects). Mỗi dự án có phần mô tả vấn đề, cách mình xử lý, công nghệ đã dùng và những giới hạn còn lại.
 
 > Phiên bản hiện tại là một trang tĩnh. Mã giao diện, nội dung song ngữ và ảnh minh họa đều nằm trong [index.html](index.html).
 
@@ -41,8 +41,9 @@ Trang gồm năm chương. Nếu muốn xem dự án trước, bạn có thể v
 | 01 · Giới thiệu | Đọc lý do mình chọn công nghệ và cách mình học qua dự án |
 | 02 · Sản phẩm | Xem 9 dự án, mở phần chi tiết và truy cập bản demo hoặc mã nguồn khi có liên kết |
 | 03 · Hành trang | Khám phá 28 công cụ thuộc 5 nhóm kỹ năng. Rê chuột để dừng dải công cụ |
-| 04 · Chặng đường | Mở từng mốc về đại học, công việc bán thời gian, các dự án cá nhân và dự định tiếp theo |
-| 05 · Liên hệ | Sao chép email hoặc mở các kênh liên hệ như LinkedIn, GitHub và Zalo |
+| 04 · Cộng sự AI | Đọc cách mình làm việc cùng AI: quy trình 4 bước, việc giao cho AI và việc mình tự giữ lại |
+| 05 · Chặng đường | Mở từng mốc về đại học, công việc bán thời gian, các dự án cá nhân và dự định tiếp theo |
+| 06 · Liên hệ | Sao chép email hoặc mở các kênh liên hệ như LinkedIn, GitHub và Zalo |
 | Ngôn ngữ | Chuyển giữa tiếng Việt và tiếng Anh ngay trên trang |
 
 ### 🔄 Luồng khám phá dự án
