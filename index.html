@@ -304,6 +304,14 @@ dialog[open]{animation:fade .45s var(--ease)}
 .ai-case p:last-child{margin:0;font-size:17px;line-height:28px}
 @media (max-width:960px){.ai-top,.ai-two{grid-template-columns:1fr;gap:20px}.ai-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-step:nth-child(2){border-right:0}.ai-step:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:560px){.ai-steps{grid-template-columns:1fr}.ai-step{border-right:0;padding-right:0}.ai-step+.ai-step{border-top:1px solid var(--line)}.ai-n{font-size:36px}.ai-box{padding:22px 20px}}
+
+.ai-tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ai-tool{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--line);background:var(--surface);transition:border-color .3s,transform .3s var(--ease)}
+.ai-tool:hover{border-color:var(--focus);transform:translateY(-2px)}
+.ai-tool b{font-family:var(--sans);font-weight:600;font-size:18px;line-height:24px;color:var(--text)}
+.ai-tool span{font-size:14px;line-height:21px;color:var(--dim)}
+@media (max-width:960px){.ai-tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.ai-tool,.ai-tool:hover{transition:none;transform:none}}
 </style>
 </head>
 <body>
@@ -386,6 +394,8 @@ dialog[open]{animation:fade .45s var(--ease)}
 <section class="sec wrap ai-sec" id="ai" data-section>
  <div class="sec-head"><div class="idx"><span class="mark" data-en="Chapter 04 / Working with AI">Chương 04 / Cộng sự AI</span><span class="r" data-en="Assist  /  Verify  /  Own">Hỗ trợ  /  Kiểm chứng  /  Làm chủ</span></div><div class="rule"></div></div>
  <div class="ai-top reveal"><h2 class="display"><span data-en="AI assists,">AI là trợ thủ,</span><br><span data-en="I steer.">mình cầm lái.</span></h2><div><p data-en="AI is part of how I learn and build every day. It helps me go faster, but speed is only worth it when I still understand what I'm shipping. So I don't just ask and paste; I have a process for working with it.">AI có mặt trong cách mình học và làm mỗi ngày. Nó giúp mình đi nhanh hơn, nhưng nhanh chỉ có giá trị khi mình vẫn hiểu thứ mình làm ra. Vì vậy mình không hỏi rồi dán, mà có một quy trình riêng khi làm việc cùng AI.</p></div></div>
+ <p class="ai-label mono dim reveal" data-en="AI tools I use often">Công cụ AI mình thường dùng</p>
+ <ul class="ai-tools reveal"><li class="ai-tool"><b>Claude Code</b><span data-en="Coding assistant that works inside the project">Trợ lý lập trình làm việc trực tiếp trong dự án</span></li><li class="ai-tool"><b>ChatGPT</b><span data-en="Conversational assistant by OpenAI">Trợ lý hội thoại của OpenAI</span></li><li class="ai-tool"><b>Codex</b><span data-en="Coding assistant by OpenAI">Trợ lý lập trình của OpenAI</span></li><li class="ai-tool"><b>Gemini</b><span data-en="AI assistant by Google">Trợ lý AI của Google</span></li></ul>
  <p class="ai-label mono dim reveal" data-en="How I work with AI">Cách mình làm việc cùng AI</p>
  <ol class="ai-steps"><li class="ai-step reveal" data-d="0"><span class="ai-n">01</span><h3 data-en="Understand the problem first">Hiểu vấn đề trước</h3><p data-en="I write down the requirements and scope myself before asking AI. Then I ask it to push back: which cases did I miss, is there a simpler way.">Mình tự viết ra yêu cầu và phạm vi trước khi hỏi AI. Sau đó nhờ AI phản biện: còn trường hợp nào mình bỏ sót, cách nào đơn giản hơn.</p></li><li class="ai-step reveal" data-d="1"><span class="ai-n">02</span><h3 data-en="Give it enough context">Đưa đủ ngữ cảnh</h3><p data-en="I describe the project structure, naming conventions and constraints. Big tasks are split into small steps, each one a change I can check.">Mô tả cấu trúc dự án, quy ước đặt tên và ràng buộc. Việc lớn được chia thành từng bước nhỏ, mỗi bước là một thay đổi kiểm tra được.</p></li><li class="ai-step reveal" data-d="2"><span class="ai-n">03</span><h3 data-en="Read, run, verify">Đọc, chạy, kiểm chứng</h3><p data-en="I read every piece of code AI suggests, run it, and write tests. It stays only if I can explain why it works.">Đọc từng đoạn code AI đề xuất, chạy thử, viết kiểm thử. Chỉ giữ lại khi mình giải thích lại được vì sao nó đúng.</p></li><li class="ai-step reveal" data-d="2"><span class="ai-n">04</span><h3 data-en="Write it down to own it">Ghi lại để tự làm</h3><p data-en="Bugs and their fixes go into a journal. The next time it happens, I can handle it myself without asking again.">Lỗi gặp phải và cách sửa được ghi vào nhật ký. Lần sau gặp lại, mình tự xử lý được mà không cần hỏi lại.</p></li></ol>
  <div class="ai-two">
